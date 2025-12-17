@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>December-17</title>
+</head>
+<body>
+    <h4>Task-1</h4>
+    <script>
+        function addNumbers(a, b) {
+  return a + b;
+}
+const sum = addNumbers(5, 10);
+console.log(sum); 
+document.write(sum);
+    </script><hr>
+    <h4>Task-2</h4>
+    <script>
+        function checkNumber(num) {
+  if (num > 0) {
+    console.log("The number is positive.");
+    document.write("The number is positive.");
+  } else if (num < 0) {
+    console.log("The number is negative.");
+    document.write("The number is negative.");
+  } else {
+    console.log("The number is zero.");
+    document.write("The number is zero.")
+  }
+}
+checkNumber(10);  
+checkNumber(-5); 
+checkNumber(0);   
+
+    </script><hr>
+    <h4>Task-3</h4>
+    <script>
+        for (let i = 1; i <= 10; i++) {
+  console.log(i);
+  document.write(i);
+}
+</script><hr>
+<h4>Task-4</h4>
+<script>
+    let a = 5;
+
+while (a >= 1) {
+  console.log(a);
+  document.write(a);
+  a--; 
+}
+</script><hr>
+<h4>Task-5</h4>
+<script>
+    const car = {
+  model: "Maruthi 800",
+  year: 2025,
+  color: "Stealth Grey"
+};
+console.log(`Model: ${car.model}`);
+console.log(`Year: ${car.year}`);
+console.log(`Color: ${car.color}`);
+document.write('Model: ${car.model}');
+document.write(`Year: ${car.year}`);
+document.write(`Color: ${car.color}`);
+
+</script><hr>
+<h4>Task-6</h4>
+<script>
+    let fruits = ["Apple", "Banana"];
+
+fruits.push("Orange");       
+fruits.unshift("Strawberry");
+console.log(fruits);
+document.write(fruits);
+fruits.pop(); 
+console.log(fruits);
+document.write(fruits);
+</script><hr>
+<h4>Task-7</h4>
+<script>
+    function isPrime(num) {
+   if (num <= 1) return false;
+  if (num <= 3) return true; 
+  if (num % 2 === 0 || num % 3 === 0) return false;
+  for (let i = 5; i * i <= num; i += 6) {
+    if (num % i === 0 || num % (i + 2) === 0) return false;
+  }
+  return true;
+}
+console.log(isPrime(29)); 
+console.log(isPrime(15)); 
+document.write(isPrime(29));
+document.write(isPrime(15));
+</script><hr>
+<h4>Task-8</h4>
+<script>
+    function calculateFactorial(n) {
+  if (n < 0) return "Error: Must be a non-negative integer";
+   if (n === 0 || n === 1) return 1;
+  let result = 1;
+  for (let b = 2; b <= n; b++) {
+    result *= b;
+  }
+  return result;
+}
+console.log(calculateFactorial(5)); 
+document.write(calculateFactorial(5)); 
+</script><hr>
+<h4>Task-9</h4>
+<script>
+    function findLargest(arr) {
+  if (arr.length === 0) return -Infinity; 
+    return Math.max(...arr);
+}
+console.log(findLargest([10, 5, 20, 8])); 
+document.write(findLargest([10, 5, 20, 8])); 
+</script><hr>
+<h4>Task-10</h4>
+<script>
+    const user = {
+  id: 101,
+  name: "Arjun",
+  profile: {
+    address: {
+      city: "Chennai",
+      state: "Tamil Nadu",
+      zip: 600001
+    },
+    social: {
+      github: "arjun-dev",
+      twitter: "@arjun_codes"
+    }
+  }
+};
+const city = user.profile.address.city;
+console.log(city); 
+document.write(city);
+</script><hr>
+<h3>Task-11</h3>
+<script>
+    function getDayName(dayNumber) {
+  let day;
+
+  switch (dayNumber) {
+    case 1:
+      day = "Monday";
+      break;
+    case 2:
+      day = "Tuesday";
+      break;
+    case 3:
+      day = "Wednesday";
+      break;
+    case 4:
+      day = "Thursday";
+      break;
+    case 5:
+      day = "Friday";
+      break;
+    case 6:
+      day = "Saturday";
+      break;
+    case 7:
+      day = "Sunday";
+      break;
+    default:
+      day = "Invalid day number. Please enter 1-7.";
+  }
+
+  return day;
+}
+
+console.log(getDayName(3)); 
+console.log(getDayName(8)); 
+document.write(getDayName(3));
+document.write(getDayName(8)); 
+</script><hr>
+<h4>Task-12</h4>
+<script>
+    function rollDice() {
+  return Math.floor(Math.random() * 6) + 1;
+}
+
+console.log("You rolled a:", rollDice());
+document.write("You rolled a:", rollDice());
+</script><hr>
+<h4>Task-13</h4>
+<script>
+    function reverseString(str) {
+  const reversed = str.split("").reverse().join("");
+  console.log(reversed);
+  document.write(reversed);
+}
+
+reverseString("JavaScript"); 
+</script><hr>
+<h4>Task-14</h4>
+<script>
+    let count = 10;
+console.log(count++); 
+//console.log(count);  
+//document.write(count); 
+let items = 5;
+console.log(items--); 
+console.log(items);   
+document.write(items--);
+document.write(items);
+</script><hr>
+<h4>Task-15</h4>
+<script>
+    let c = 5;
+let d = 10;
+
+console.log(`Before Swap: c = ${c}, d = ${d}`);
+let temp = c; 
+c= d;
+d = temp;
+console.log(`After Swap: c = ${c}, d = ${d}`);
+document.write(`After Swap: c = ${c}, d = ${d}`);
+</script><hr>
+<h4>Task-16</h4>
+<script>
+    function findLargest(f, g, h) {
+  let largest;
+
+  if (f >= g && f >= h) {
+    largest = f;
+  } else if (g >= f && g >= h) {
+    largest = g;
+  } else {
+    largest = h;
+  }
+
+  return largest;
+}
+console.log("The largest number is:", findLargest(25, 42, 18)); 
+document.write("The largest number is:", findLargest(25, 42, 18));
+</script><hr>
+<h4>Task-17</h4>
+<script>
+    function calculator(num1, num2, operator) {
+  let result;
+
+  if (operator === "+") {
+    result = num1 + num2;
+  } else if (operator === "-") {
+    result = num1 - num2;
+  } else if (operator === "*") {
+    result = num1 * num2;
+  } else if (operator === "/") {
+    // Check for division by zero
+    if (num2 === 0) {
+      return "Error: Division by zero is not allowed.";
+    }
+    result = num1 / num2;
+  } else if (operator === "%") {
+    result = num1 % num2;
+  } else {
+    return "Error: Invalid operator. Please use +, -, *, /, or %.";
+  }
+
+  return `Result: ${num1} ${operator} ${num2} = ${result}`;
+}
+console.log(calculator(10, 5, "+"));  
+console.log(calculator(10, 3, "%"));  
+console.log(calculator(20, 0, "/"));  
+document.write(calculator(10, 5, "+")); 
+document.write(calculator(10, 3, "%")); 
+document.write(calculator(20, 0, "/"));
+</script><hr>
+<h4>Task-18</h4>
+<script>
+    function checkEvenOdd(num) {
+  if (num % 2 === 0) {
+    console.log(`${num} is even.`);
+    document.write(`${num} is even.`);
+  } else {
+    console.log(`${num} is odd.`);
+    document.write(`${num} is odd.`);
+  }
+}
+checkEvenOdd(10); 
+checkEvenOdd(7);  
+</script><hr>
+<h4>Task-19</h4>
+<script>
+    const age = 20;
+
+const result = age >= 18 ? "Eligible to vote" : "Not eligible to vote";
+console.log(result); 
+document.write(result);
+</script><hr>
+<h4>Task-20</h4>
+<script>
+    console.log(5 == "5"); 
+console.log(1 == true); 
+console.log(null == undefined); 
+</script><hr>
+<h4>Task-21</h4>
+<script>
+    function isDivisibleBy3And5(num) {
+  if (num % 3 === 0 && num % 5 === 0) {
+    return `${num} is divisible by both 3 and 5.`;
+  } else {
+    return `${num} is NOT divisible by both 3 and 5.`;
+  }
+}
+console.log(isDivisibleBy3And5(15)); 
+console.log(isDivisibleBy3And5(9));  
+document.write(isDivisibleBy3And5(15));
+document.write(isDivisibleBy3And5(9));  
+</script><hr>
+<h4>Task-22</h4>
+<script>
+    let total = 0;
+
+for (let j = 1; j <= 5; j++) {
+  total += j; 
+  console.log(`Step ${j}: Total is ${total}`);
+  document.write(`Step ${j}: Total is ${total}`);
+}
+</script><hr>
+<h4>Task-23</h4>
+<script>
+    const number = 5;
+const square = number ** 2; 
+const cube = number ** 3;
+console.log(`The square of ${number} is: ${square}`); 
+console.log(`The cube of ${number} is: ${cube}`);  
+document.write(`The square of ${number} is: ${square}`);
+document.write(`The cube of ${number} is: ${cube}`); 
+</script><hr>
+<h4>Task-24</h4>
+<script>
+    function checkCenturyYear(year) {
+    if (year % 100 === 0 && year % 400 === 0) {
+    console.log(`${year} is a century year and is divisible by 400 (Leap Century Year).`);
+    document.write(`${year} is a century year and is divisible by 400 (Leap Century Year).`);
+  } else if (year % 100 === 0) {
+    console.log(`${year} is a century year but NOT divisible by 400.`);
+    document.write(`${year} is a century year but NOT divisible by 400.`);
+  } else {
+    console.log(`${year} is NOT a century year.`);
+    document.write(`${year} is NOT a century year.`);
+  }
+}
+checkCenturyYear(2000); 
+checkCenturyYear(1900); 
+checkCenturyYear(2025); 
+
+</script><hr>
+<h4>Task-25</h4>
+<script>
+function checkChar(char) {
+  const lowerChar = char.toLowerCase();
+  const vowels = "aeiou";
+  if (lowerChar.length !== 1 || !/[a-z]/.test(lowerChar)) {
+    return "Invalid input. Please enter a single letter.";
+  }
+
+  if (vowels.includes(lowerChar)) {
+    return `${char} is a vowel.`;
+  } else {
+    return `${char} is a consonant.`;
+  }
+}
+console.log(checkChar("A")); 
+console.log(checkChar("b")); 
+document.write(checkChar("A")); 
+document.write(checkChar("b")); 
+</script><hr>
+<h4>Task-26</h4>
+<script>
+    function checkMultipleOfTen(num) {
+  if (num % 10 === 0) {
+    console.log(`${num} is a multiple of 10.`);
+    document.write(`${num} is a multiple of 10.`);
+  } else {
+    console.log(`${num} is NOT a multiple of 10.`);
+    document.write(`${num} is NOT a multiple of 10.`);
+  }
+}
+checkMultipleOfTen(50);  
+checkMultipleOfTen(23);  
+</script><hr>
+<h4>Task-27</h4>
+<script>
+    const k = 25;
+const l = 42;
+
+if (k > l) {
+  console.log(`${k} is greater than ${l}`);
+} else if (l > k) {
+  console.log(`${l} is greater than ${k}`);
+} else {
+  console.log("Both numbers are equal.");
+}
+
+</script><hr>
+<h4>Task-28</h4>
+<script>
+function switchCalculator(num1, num2, operator) {
+  let result;
+
+  switch (operator) {
+    case "+":
+      result = num1 + num2;
+      break;
+    case "-":
+      result = num1 - num2;
+      break;
+    case "*":
+      result = num1 * num2;
+      break;
+    case "/":
+          result = num2 !== 0 ? num1 / num2 : "Error: Division by zero";
+      break;
+    default:
+      return "Error: Invalid operator. Please use +, -, *, or /.";
+  }
+
+  return `Result: ${result}`;
+}
+console.log(switchCalculator(15, 5, "/")); 
+console.log(switchCalculator(10, 20, "*")); 
+console.log(switchCalculator(10, 5, "&"));  
+</script><hr>
+<h4>Task-29</h4>
+<script>
+    const num = -5;
+const res = num < 0 ? "Negative" : "Not Negative";
+console.log(res);
+</script><hr>
+<h4>Task-30</h4>
+<script>function categorizeAge(age) {
+  if (age < 0) {
+    return "Invalid age";
+  } else if (age < 13) {
+    return "Child";
+  } else if (age >= 13 && age <= 19) {
+    return "Teen";
+  } else if (age >= 20 && age <= 59) {
+    return "Adult";
+  } else {
+    return "Senior";
+  }
+}
+console.log(categorizeAge(10)); 
+console.log(categorizeAge(15));  
+console.log(categorizeAge(70)); 
+</script><hr>
+<h4>Task-31</h4>
+<script>
+    const str = "";
+
+if (str.length === 0) {
+  console.log("The string is empty.");
+} else {
+  console.log("The string is not empty.");
+}
+
+</script><hr>
+<h4>Task-32</h4>
+<script>
+    function getDaysInMonth(monthName) {
+  // Convert input to lowercase to ensure the check is case-insensitive
+  const month = monthName.toLowerCase();
+
+  switch (month) {
+    case "january":
+    case "march":
+    case "may":
+    case "july":
+    case "august":
+    case "october":
+    case "december":
+      return `${monthName} has 31 days.`;
+
+    case "april":
+    case "june":
+    case "september":
+    case "november":
+      return `${monthName} has 30 days.`;
+
+    case "february":
+      return `${monthName} has 28 days (29 in a leap year).`;
+
+    default:
+      return "Invalid month name. Please check your spelling.";
+  }
+}
+console.log(getDaysInMonth("January"));  
+console.log(getDaysInMonth("april"));
+</script><hr>
+<h4>Task-33</h4>
+<script>
+    function isValidTriangle(angle1, angle2, angle3) {
+  const sum = angle1 + angle2 + angle3;
+    if (sum === 180 && angle1 > 0 && angle2 > 0 && angle3 > 0) {
+    console.log("The triangle is valid.");
+  } else {
+    console.log("The triangle is NOT valid.");
+  }
+}
+isValidTriangle(60, 60, 60); // Output: The triangle is valid.
+isValidTriangle(90, 45, 45); // Output: The triangle is valid.
+</script><hr>
+<h4>Task-34</h4>
+<script>
+    for (let m = 1; m <= 10; m++) {
+  console.log(3 * m);
+}
+</script><hr>
+<h4>Task-35</h4>
+<script>
+    let coun = 10;
+
+while (coun >= 1) {
+  console.log(coun);
+  coun--; 
+}
+
+console.log("Liftoff!");
+
+</script>
+</body>
+</html>
